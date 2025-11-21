@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi there! I am Abhijeet and I am a MS in CS student flying in the world of technology and development.
 
 <!--
 **abhi16apr/abhi16apr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
